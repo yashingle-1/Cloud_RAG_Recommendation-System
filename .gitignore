@@ -1,0 +1,13 @@
+chroma_db/
+venv/
+rag/
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+*.bin
+.env
+.DS_Store
+node_modules/
+.next/
+*.log
